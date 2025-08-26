@@ -1,0 +1,528 @@
+/* Islamic-themed Masjid Financial Management System Styles */
+
+:root {
+    --islamic-green: #2d5a27;
+    --islamic-green-light: #4a7c59;
+    --islamic-gold: #d4af37;
+    --islamic-gold-light: #e6c947;
+    --islamic-blue: #1e3a8a;
+    --islamic-cream: #f8f6e8;
+    --shadow-color: rgba(45, 90, 39, 0.1);
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--islamic-cream);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.bg-islamic {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    box-shadow: 0 2px 10px var(--shadow-color);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: white !important;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    border-radius: 0.375rem;
+    margin: 0 0.2rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white !important;
+    transform: translateY(-1px);
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 0.5rem;
+}
+
+.dropdown-item {
+    padding: 0.75rem 1.25rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: var(--islamic-green);
+    color: white;
+}
+
+/* Mobile navigation improvements */
+@media (max-width: 991.98px) {
+    .mobile-section-header {
+        color: rgba(255, 255, 255, 0.7) !important;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        padding: 0.5rem 1rem 0.25rem 1rem !important;
+        cursor: default;
+        pointer-events: none;
+    }
+    
+    .mobile-sub-item .nav-link {
+        padding-left: 2.5rem !important;
+        padding-top: 0.75rem !important;
+        padding-bottom: 0.75rem !important;
+        font-size: 0.9rem;
+        border-left: 2px solid transparent;
+        margin-left: 1rem;
+        transition: all 0.2s ease;
+    }
+    
+    .mobile-sub-item .nav-link:hover {
+        border-left-color: rgba(255, 255, 255, 0.3);
+        background-color: rgba(255, 255, 255, 0.05);
+        transform: translateX(3px);
+    }
+    
+    .mobile-sub-item .nav-link.active {
+        border-left-color: var(--islamic-gold);
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    .mobile-sub-item .nav-link i {
+        width: 1.2rem;
+        margin-right: 0.75rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 15px var(--shadow-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    color: white;
+    border-bottom: none;
+    padding: 1.25rem;
+    font-weight: 600;
+}
+
+.card-header.bg-success {
+    background: linear-gradient(135deg, #28a745 0%, #34ce57 100%) !important;
+}
+
+.card-header.bg-warning {
+    background: linear-gradient(135deg, #ffc107 0%, var(--islamic-gold) 100%) !important;
+    color: #333 !important;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 0.5rem;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--islamic-blue) 0%, #3b82f6 100%);
+    box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(30, 58, 138, 0.4);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    box-shadow: 0 4px 15px rgba(45, 90, 39, 0.3);
+}
+
+.btn-success:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(45, 90, 39, 0.4);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, var(--islamic-gold) 0%, var(--islamic-gold-light) 100%);
+    color: #333;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-warning:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+    color: #333;
+}
+
+.btn-outline-primary {
+    border: 2px solid var(--islamic-blue);
+    color: var(--islamic-blue);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--islamic-blue);
+    border-color: var(--islamic-blue);
+}
+
+.btn-outline-success {
+    border: 2px solid var(--islamic-green);
+    color: var(--islamic-green);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--islamic-green);
+    border-color: var(--islamic-green);
+}
+
+/* Form Elements */
+.form-control,
+.form-select {
+    border: 2px solid #e9ecef;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--islamic-green);
+    box-shadow: 0 0 0 0.2rem rgba(45, 90, 39, 0.25);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+}
+
+.input-group-text {
+    background-color: var(--islamic-green);
+    color: white;
+    border: 2px solid var(--islamic-green);
+    font-weight: 600;
+}
+
+/* Tables */
+.table {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.table thead th {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(45, 90, 39, 0.05);
+}
+
+.table td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-color: #e9ecef;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+}
+
+/* Alerts */
+.alert {
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: rgba(45, 90, 39, 0.1);
+    color: var(--islamic-green);
+    border-left: 4px solid var(--islamic-green);
+}
+
+.alert-info {
+    background-color: rgba(30, 58, 138, 0.1);
+    color: var(--islamic-blue);
+    border-left: 4px solid var(--islamic-blue);
+}
+
+.alert-warning {
+    background-color: rgba(212, 175, 55, 0.1);
+    color: #856404;
+    border-left: 4px solid var(--islamic-gold);
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+/* Dashboard Cards */
+.card.bg-success,
+.card.bg-info,
+.card.bg-danger,
+.card.bg-warning,
+.card.bg-primary,
+.card.bg-secondary {
+    background: linear-gradient(135deg, var(--color-start) 0%, var(--color-end) 100%);
+    border: none;
+    color: white;
+}
+
+.card.bg-success {
+    --color-start: var(--islamic-green);
+    --color-end: var(--islamic-green-light);
+}
+
+.card.bg-info {
+    --color-start: #17a2b8;
+    --color-end: #3dd5f3;
+}
+
+.card.bg-danger {
+    --color-start: #dc3545;
+    --color-end: #fd7e92;
+}
+
+.card.bg-warning {
+    --color-start: var(--islamic-gold);
+    --color-end: var(--islamic-gold-light);
+    color: #333 !important;
+}
+
+.card.bg-primary {
+    --color-start: var(--islamic-blue);
+    --color-end: #3b82f6;
+}
+
+.card.bg-secondary {
+    --color-start: #6c757d;
+    --color-end: #9599a3;
+}
+
+/* Modal */
+.modal-content {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    color: white;
+    border-bottom: none;
+    border-radius: 0.75rem 0.75rem 0 0;
+}
+
+.btn-close {
+    filter: brightness(0) invert(1);
+}
+
+/* Tabs */
+.nav-tabs {
+    border-bottom: 2px solid var(--islamic-green);
+}
+
+.nav-tabs .nav-link {
+    color: var(--islamic-green);
+    border: none;
+    border-radius: 0.5rem 0.5rem 0 0;
+    padding: 1rem 1.5rem;
+    font-weight: 500;
+    margin-right: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link.active {
+    background: linear-gradient(135deg, var(--islamic-green) 0%, var(--islamic-green-light) 100%);
+    color: white;
+    border: none;
+}
+
+.nav-tabs .nav-link:hover {
+    background-color: rgba(45, 90, 39, 0.1);
+    color: var(--islamic-green);
+}
+
+/* Text Colors */
+.text-success {
+    color: var(--islamic-green) !important;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.85rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .card-header h5 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .col-lg-3,
+    .col-md-6 {
+        margin-bottom: 1rem;
+    }
+    
+    .btn-group-vertical .btn {
+        margin-bottom: 0.5rem;
+    }
+    
+    .modal-dialog {
+        margin: 1rem;
+    }
+    
+    .table td,
+    .table th {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* Loading and Animation States */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Islamic Decorative Elements */
+.card-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--islamic-gold) 0%, transparent 100%);
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .btn,
+    .card-header,
+    .modal {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    body {
+        background-color: white !important;
+    }
+}
+
+/* Custom Utilities */
+.shadow-islamic {
+    box-shadow: 0 4px 15px var(--shadow-color) !important;
+}
+
+.border-islamic {
+    border-color: var(--islamic-green) !important;
+}
+
+.bg-islamic-light {
+    background-color: var(--islamic-cream) !important;
+}
+
+/* Focus indicators for accessibility */
+.btn:focus,
+.form-control:focus,
+.form-select:focus {
+    outline: 2px solid var(--islamic-gold);
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --islamic-green: #1a4a1a;
+        --islamic-gold: #b8941f;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

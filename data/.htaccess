@@ -1,0 +1,55 @@
+# Deny all access to data directory
+Deny from all
+
+# Alternative for Apache 2.4+
+<RequireAll>
+    Require all denied
+</RequireAll>
+
+# Prevent directory browsing
+Options -Indexes
+
+# Disable script execution
+<Files "*.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.cgi">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.pl">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.py">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.sh">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Block access to JSON files from web
+<Files "*.json">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Block access to log files
+<Files "*.log">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Add security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>

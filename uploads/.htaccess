@@ -1,0 +1,89 @@
+# Security configuration for uploads directory
+
+# Prevent PHP execution in uploads directory
+<Files "*.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.php3">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.php4">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.php5">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.phtml">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.cgi">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.pl">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.py">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.sh">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Prevent directory browsing
+Options -Indexes
+
+# Set proper MIME types for images
+<IfModule mod_mime.c>
+    AddType image/jpeg .jpg .jpeg
+    AddType image/png .png
+    AddType image/gif .gif
+    AddType application/pdf .pdf
+</IfModule>
+
+# Security headers for uploaded files
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Content-Security-Policy "default-src 'self'"
+</IfModule>
+
+# Cache control for images
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType application/pdf "access plus 1 week"
+</IfModule>
+
+# Prevent access to certain file types
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql|bak|swp)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# File size limits (adjust as needed)
+LimitRequestBody 5242880  # 5MB limit
+
+# Only allow specific file extensions
+<FilesMatch "!\.(jpe?g|png|gif|pdf)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
